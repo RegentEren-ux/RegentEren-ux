@@ -1,4 +1,4 @@
-# Ola eu so o Nondo Carlios
+# Olá, eu so o Nondo Carlios
 <br>
 
 Chamo-me Nondo Carlitos, mas todos me conhecem por Eren. Vivo em Maputo e sou estudante do 2.º ano de Administração de Sistemas de Informação e Redes (LASIR) na Universidade São Tomás de Moçambique, no regime pós-laboral. Conciliar o trabalho com os estudos ensinou-me disciplina: acordo cedo, trabalho durante o dia e reservo as noites para estudar e construir.
